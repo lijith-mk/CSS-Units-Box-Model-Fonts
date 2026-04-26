@@ -1,0 +1,49 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    width: 100vw;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Container */
+.container {
+    width: 50vw;               /* 25% left + 25% right */
+    margin-left: 25vw;
+    margin-right: 25vw;
+
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+
+    text-align: center;
+}
+
+/* Image wrapper */
+.image-display img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+
+    /* Gradient (mentor requirement) */
+    background: linear-gradient(to right, orange, green);
+
+    /* Font customization */
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+
+    cursor: pointer;
+}
